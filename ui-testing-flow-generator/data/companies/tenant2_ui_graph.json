@@ -1,0 +1,53 @@
+{
+  "company_id": "tenant2",
+  "nodes": {
+    "node_1": {
+      "id": "node_1",
+      "step_name": "Enter email",
+      "element_type": "input",
+      "interaction_type": "type",
+      "selector": {
+        "primary": "input[type='email']",
+        "fallbacks": [
+          "#email",
+          "[name='email']"
+        ],
+        "text_content": null,
+        "aria_label": "Email address"
+      },
+      "discovered_at": "2025-09-09T20:38:01.812348"
+    },
+    "node_2": {
+      "id": "node_2",
+      "step_name": "Click submit button",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button[type='submit']",
+        "fallbacks": [
+          ".submit-btn",
+          "#submit"
+        ],
+        "text_content": "Submit",
+        "aria_label": null
+      },
+      "discovered_at": "2025-09-09T20:38:01.812348"
+    }
+  },
+  "edges": [
+    {
+      "from_node": "node_1",
+      "to_node": "node_2",
+      "condition": null,
+      "weight": 1.0
+    }
+  ],
+  "entry_points": [
+    "node_1"
+  ],
+  "metadata": {
+    "start_url": "https://app-nerdwalletplanning.staging.quinncognito.com/"
+  },
+  "created_at": "2025-09-09T20:38:01.812348",
+  "updated_at": "2025-09-09T20:38:01.812348"
+}

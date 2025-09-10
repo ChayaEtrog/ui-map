@@ -1,0 +1,301 @@
+{
+  "company_id": "tenant3",
+  "nodes": {
+    "f74e3c2e5c10": {
+      "id": "f74e3c2e5c10",
+      "step_name": "Click Log in",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(1)",
+        "fallbacks": [
+          "text='Log in'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "Log in",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "2cc75b0ac39d": {
+      "id": "2cc75b0ac39d",
+      "step_name": "Click Back",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(2)",
+        "fallbacks": [
+          "text='Back'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "Back",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "f11713dead41": {
+      "id": "f11713dead41",
+      "step_name": "Click Read more",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(3)",
+        "fallbacks": [
+          "[aria-label='Read more']",
+          "text='Read more'"
+        ],
+        "xpath": "//body/div/div/div/div/button",
+        "text_content": "Read more",
+        "aria_label": "Read more",
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": "Read more",
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "f0fbb093a073": {
+      "id": "f0fbb093a073",
+      "step_name": "Click Yes please",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(1)",
+        "fallbacks": [
+          "text='Yes please'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "Yes please",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "83c34447fe13": {
+      "id": "83c34447fe13",
+      "step_name": "Click No thanks, just get my plan",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(2)",
+        "fallbacks": [
+          "text='No thanks, just get my plan'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "No thanks, just get my plan",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "223394f7ad69": {
+      "id": "223394f7ad69",
+      "step_name": "Click Login",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(3)",
+        "fallbacks": [
+          "text='Login'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "Login",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "3cfbed58e95e": {
+      "id": "3cfbed58e95e",
+      "step_name": "Click Read more",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(4)",
+        "fallbacks": [
+          "[aria-label='Read more']",
+          "text='Read more'"
+        ],
+        "xpath": "//body/div/div/div/div/button",
+        "text_content": "Read more",
+        "aria_label": "Read more",
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": "Read more",
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "d3ba28701066": {
+      "id": "d3ba28701066",
+      "step_name": "Enter Phone number",
+      "element_type": "input",
+      "interaction_type": "type",
+      "selector": {
+        "primary": "input:nth-child(1)",
+        "fallbacks": [
+          "[placeholder='Phone number']"
+        ],
+        "xpath": "//div/div/div/div/div/input",
+        "text_content": "",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": "Phone number"
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    },
+    "e8e1cad304b5": {
+      "id": "e8e1cad304b5",
+      "step_name": "Click Get started",
+      "element_type": "button",
+      "interaction_type": "click",
+      "selector": {
+        "primary": "button:nth-child(2)",
+        "fallbacks": [
+          "text='Get started'"
+        ],
+        "xpath": "//div/div/div/div/div/button",
+        "text_content": "Get started",
+        "aria_label": null,
+        "data_testid": null
+      },
+      "representative_values": null,
+      "conditions": {},
+      "metadata": {
+        "aria_label": null,
+        "data_testid": null,
+        "placeholder": null
+      },
+      "discovered_at": "2025-09-09T20:39:28.809855",
+      "last_validated": null
+    }
+  },
+  "edges": [
+    {
+      "from_node": "f74e3c2e5c10",
+      "to_node": "2cc75b0ac39d",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f74e3c2e5c10",
+      "to_node": "f11713dead41",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f11713dead41",
+      "to_node": "f0fbb093a073",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f11713dead41",
+      "to_node": "83c34447fe13",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f11713dead41",
+      "to_node": "223394f7ad69",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f11713dead41",
+      "to_node": "3cfbed58e95e",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "f74e3c2e5c10",
+      "to_node": "d3ba28701066",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "e8e1cad304b5",
+      "to_node": "223394f7ad69",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    },
+    {
+      "from_node": "e8e1cad304b5",
+      "to_node": "3cfbed58e95e",
+      "condition": null,
+      "weight": 1.0,
+      "interaction_data": null
+    }
+  ],
+  "entry_points": [],
+  "metadata": {},
+  "created_at": "2025-09-09T20:39:28.811848",
+  "updated_at": "2025-09-09T20:40:28.137997"
+}
